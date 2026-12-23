@@ -1,0 +1,77 @@
+{
+  "@@locale": "en",
+  "appName": "Takeoff",
+  "signIn": "Sign in",
+  "signUp": "Create account",
+  "welcomeBack": "Welcome back",
+  "createYourAccount": "Create your account",
+  "email": "Email",
+  "password": "Password",
+  "name": "Name",
+  "continueWithGoogle": "Continue with Google",
+  "or": "or",
+  "noAccount": "No account yet? Create one",
+  "haveAccount": "Already have an account? Sign in",
+  "invalidEmail": "Enter a valid email",
+  "passwordTooShort": "At least 8 characters",
+  "requiredField": "Required",
+  "hello": "Hi {name}",
+  "@hello": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "homeSubtitle": "Here is where your product lives. Swap these cards for your own screens.",
+  "currentPlan": "Current plan",
+  "free": "Free",
+  "upgrade": "Upgrade",
+  "proFeature": "Pro feature",
+  "proFeatureUnlocked": "This card only shows up for subscribers. Put your paid feature here.",
+  "proFeatureLocked": "Subscribe to unlock this one.",
+  "subscription": "Subscription",
+  "perMonth": "/ month",
+  "perYear": "/ year",
+  "yourPlan": "Your plan",
+  "choose": "Choose",
+  "renewsOn": "Renews on {date}",
+  "@renewsOn": {
+    "placeholders": {
+      "date": { "type": "String" }
+    }
+  },
+  "endsOn": "Ends on {date}",
+  "@endsOn": {
+    "placeholders": {
+      "date": { "type": "String" }
+    }
+  },
+  "cancelSubscription": "Cancel subscription",
+  "cancelTitle": "Cancel your subscription?",
+  "cancelBody": "You keep access until the end of the current period.",
+  "keepIt": "Keep it",
+  "cancel": "Cancel",
+  "manageBilling": "Manage billing",
+  "finishPayment": "Finish the payment in the browser, the app updates when you come back.",
+  "profile": "Profile",
+  "save": "Save",
+  "saved": "Saved",
+  "changePassword": "Change password",
+  "setPassword": "Set a password",
+  "currentPassword": "Current password",
+  "newPassword": "New password",
+  "passwordChanged": "Password changed",
+  "deleteAccount": "Delete account",
+  "deleteTitle": "Delete your account?",
+  "deleteBody": "This removes your data and cancels any subscription. It cannot be undone.",
+  "delete": "Delete",
+  "logout": "Sign out",
+  "settings": "Settings",
+  "theme": "Theme",
+  "themeSystem": "System",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "language": "Language",
+  "languageSystem": "System default",
+  "retry": "Try again",
+  "somethingWrong": "Something went wrong"
+}
